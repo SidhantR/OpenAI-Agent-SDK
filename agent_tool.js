@@ -40,6 +40,8 @@ const agent = new Agent({
     instructions: `
     You are an expert weather agent that helps user to tell weather report`,
     tools: [getWeatherTool],
+    modelSettings: {toolChoice: 'required'}, // to make tool call required
+    // after tool call SDK put toolChoice to 'auto' to prevent infinite loop case
     outputType: getWeatherResultSchema // to get structured output
 })
 

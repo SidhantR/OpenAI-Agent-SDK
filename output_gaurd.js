@@ -1,6 +1,6 @@
 import { Agent, OutputGuardrailTripwireTriggered, run } from '@openai/agents'
 import 'dotenv/config'
-import z from 'zod'
+import {z} from 'zod'
 
 
 
