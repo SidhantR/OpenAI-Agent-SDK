@@ -1,0 +1,17 @@
+MCP is and open protocol that standardizes how application provide context to model MCP provide a standardizes way to connect AI models to different data sources and tools  (like USB c port)
+Standardizes how AI applications discover and communicate with external tools.
+Standard way to feed context into LLM 
+
+Three types of MCP Server
+1 Hosted MCP server tools - remote MCP server used as tools by the OPENAPI response API 
+
+Instead of our Code calling an MCP server , the Open API Response API invokes the remote tool endpoint and streams the result back to the model
+
+2 Streamable HTTP MCP Servers - local or remote servers that implemenet the Streamable HTTP transport 
+
+Client query --> Open AI server (mcp tool request) --> client call MCP server --> resp from MCP ---> send back to OpenAI server --->OpenAi server -->  Client
+
+3 Stdio MCP server
+server accessed via Standard input/output
+
+
